@@ -9,5 +9,7 @@ cd D-85-DiscordBot.py
 2. run start.bat
 
 ## exit codes:
+- 0 {app exited with error}
+- 1 {app exited with no errors}
 - 2 {app updated}
 - 3 {--debug on (bot not starting)}
